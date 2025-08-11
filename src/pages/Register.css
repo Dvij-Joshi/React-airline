@@ -1,0 +1,361 @@
+.register-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  position: relative;
+}
+
+.register-container {
+  min-height: 100vh;
+  padding: 0;
+}
+
+.register-image-section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.register-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.register-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.register-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, rgba(16, 185, 129, 0.8), rgba(245, 158, 11, 0.8));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.register-content {
+  text-align: center;
+  color: white;
+}
+
+.register-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.register-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.benefits-list {
+  text-align: left;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.benefit-item i {
+  color: var(--accent-color);
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+.register-form-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: white;
+  padding: 40px;
+}
+
+.register-form-container {
+  width: 100%;
+  max-width: 550px;
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.register-header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.register-header p {
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
+.register-form .form-group {
+  margin-bottom: 25px;
+}
+
+.register-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-light);
+  z-index: 2;
+}
+
+.register-form .form-control {
+  width: 100%;
+  height: 50px;
+  border: 2px solid #e1e8ed;
+  border-radius: 10px;
+  padding: 0 20px 0 45px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+}
+
+.register-form .form-control:focus {
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 0.2rem rgba(16, 185, 129, 0.25);
+  background: white;
+  outline: none;
+}
+
+.register-form .form-control.error {
+  border-color: #dc3545;
+  background-color: #fff5f5;
+}
+
+.error-text {
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: block;
+}
+
+.form-options {
+  margin-bottom: 30px;
+}
+
+.terms-agreement {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.terms-agreement input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--secondary-color);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.terms-agreement label {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.terms-agreement a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.terms-agreement a:hover {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.register-btn {
+  width: 100%;
+  height: 50px;
+  background: linear-gradient(45deg, var(--secondary-color), var(--accent-color));
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.register-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(16, 185, 129, 0.4);
+}
+
+.register-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.loading-spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.social-register {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.social-register p {
+  color: var(--text-light);
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.social-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-btn {
+  flex: 1;
+  height: 45px;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  background: white;
+  color: var(--text-dark);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.google-btn:hover {
+  border-color: #db4437;
+  color: #db4437;
+  background: #fef7f7;
+}
+
+.facebook-btn:hover {
+  border-color: #4267B2;
+  color: #4267B2;
+  background: #f7f9ff;
+}
+
+.login-link {
+  text-align: center;
+}
+
+.login-link p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.login-link a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.login-link a:hover {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+/* Responsive styles */
+@media (max-width: 991px) {
+  .register-image-section {
+    height: 40vh;
+  }
+  
+  .register-form-section {
+    min-height: 60vh;
+    padding: 30px 20px;
+  }
+  
+  .register-content h2 {
+    font-size: 2.5rem;
+  }
+  
+  .register-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .register-image-section {
+    height: 30vh;
+  }
+  
+  .register-form-section {
+    padding: 20px 15px;
+  }
+  
+  .register-header h1 {
+    font-size: 2rem;
+  }
+  
+  .social-buttons {
+    flex-direction: column;
+  }
+  
+  .terms-agreement {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .terms-agreement input[type="checkbox"] {
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,168 @@
+.destinations-page {
+  margin-top: 0;
+  padding-top: 0;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.country_section {
+  padding: 80px 0;
+}
+
+.country_section .container {
+  max-width: 1200px;
+}
+
+.heading_container.heading_center {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.heading_container h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  color: var(--text-dark);
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.heading_container p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin: 0;
+}
+
+.countries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.country-card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.country-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.country-image {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.country-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.country-card:hover .country-image img {
+  transform: scale(1.05);
+}
+
+.country-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  padding: 30px 20px 20px;
+  color: white;
+}
+
+.country-content {
+  text-align: left;
+}
+
+.country-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-family: "Playfair Display", serif;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.country-description {
+  font-size: 0.95rem;
+  margin: 0;
+  opacity: 0.9;
+  line-height: 1.4;
+  color: #87ceeb;
+  font-weight: 500;
+}
+
+/* Layout padding */
+.layout_padding {
+  padding: 80px 0;
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+  .countries-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .destinations-page {
+    margin-top: 120px;
+  }
+  
+  .heading_container h2 {
+    font-size: 2rem;
+  }
+  
+  .countries-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 15px;
+  }
+  
+  .country-image {
+    height: 200px;
+  }
+  
+  .country-name {
+    font-size: 1.5rem;
+  }
+  
+  .country-description {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .heading_container h2 {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+  }
+  
+  .country-image {
+    height: 180px;
+  }
+  
+  .country-overlay {
+    padding: 20px 15px 15px;
+  }
+  
+  .country-name {
+    font-size: 1.3rem;
+  }
+  
+  .country-description {
+    font-size: 0.85rem;
+  }
+}
